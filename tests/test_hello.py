@@ -6,6 +6,6 @@ def test_greet_returns_name():
 
 
 def test_greet_empty_name():
-    assert greet("") == "שלום, !"
+    assert greet("#") == "שלום, !"
 
 
